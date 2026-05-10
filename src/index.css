@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0f16;
+  --color-surface: #111720;
+  --color-surface2: #171f2e;
+  --color-surface3: #1d2639;
+  --color-border: #243047;
+  --color-accent: #00e5b0;
+  --color-accent2: #0ea5e9;
+  --color-accent3: #a78bfa;
+  --color-danger: #f43f5e;
+  --color-warn: #f59e0b;
+  --color-text: #e2e8f0;
+  --color-text2: #64748b;
+  --color-text3: #94a3b8;
+  --color-online: #22c55e;
+  
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-sans: 'Sora', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-bg text-text overflow-hidden h-full;
+  }
+}
+
+.ico-stok { @apply bg-accent/10; }
+.ico-jual { @apply bg-accent2/10; }
+.ico-gedung { @apply bg-accent3/10; }
+.ico-alert { @apply bg-danger/10; }
+.ico-report { @apply bg-warn/10; }
+.ico-team { @apply bg-white/10; }
+
+::-webkit-scrollbar {
+  @apply w-1;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full;
+}
+
